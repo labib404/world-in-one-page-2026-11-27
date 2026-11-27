@@ -1,0 +1,271 @@
+<!doctype html>
+<!-- Friday 27 November 2026 on one page. Hand-written HTML and SVG, rendered to entry.png (1024 × 1024) by
+     tools/render.mjs. Every story was reported on 27 November 2026; the outlets are named under each one, and a
+     story only one outlet carried is marked ◆ single source. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --night: #0d1b2a; --ink: #111a24; --paper: #fbfaf7; --mute: #59636f; --line: #d9dde2;
+    --pacific: #0b7a8f; --europe: #2f4fa8; --asia: #c0392b; --americas: #b36b00; --money: #1d7a4a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; background: var(--paper); color: var(--ink);
+    font-family: 'Segoe UI', Arial, sans-serif; }
+  .head { font-family: Bahnschrift, 'Segoe UI', sans-serif; font-stretch: condensed; }
+
+  /* Masthead: a dark band with the date as the largest words on the page */
+  .mast { height: 104px; background: var(--night); color: #fff; display: flex; align-items: center;
+    justify-content: space-between; padding: 0 30px; }
+  .mast .day { font: 600 17px/1 Bahnschrift, sans-serif; letter-spacing: 0.32em; color: #7fd3e0; }
+  .mast .date { font: 700 54px/1 Bahnschrift, sans-serif; font-stretch: condensed; letter-spacing: -0.01em; margin-top: 4px; }
+  .mast .name { text-align: right; }
+  .mast .name b { display: block; font: 700 30px/1 Cambria, Georgia, serif; }
+  .mast .name small { display: block; margin-top: 7px; font: 600 13.5px/1.25 'Segoe UI', sans-serif; color: #b9c4cf; }
+
+  .tag { display: inline-block; font: 700 12px/1 'Segoe UI', sans-serif; letter-spacing: 0.1em; text-transform: uppercase;
+    color: #fff; padding: 4px 7px 4px; border-radius: 2px; }
+  .src { font: 600 11.5px/1.25 'Segoe UI', sans-serif; color: var(--mute); }
+  .src::before { content: 'Reported by '; font-weight: 500; }
+  .one { color: #a4441b; font-weight: 700; }
+
+  /* Lead: text and a seat chart on the left, a drawn map of New Zealand on the right */
+  .lead { display: grid; grid-template-columns: 1fr 268px; gap: 22px; padding: 16px 30px 14px; border-bottom: 3px solid var(--ink); height: 398px; }
+  .lead h1 { font: 700 39px/1.0 Bahnschrift, sans-serif; font-stretch: condensed; margin: 8px 0 7px; letter-spacing: -0.005em; }
+  .lead p.dek { font: 500 15.5px/1.34 'Segoe UI', sans-serif; }
+  .seats { display: grid; grid-template-columns: 330px 1fr; gap: 14px; align-items: center; margin: 8px 0 6px; }
+  .seats svg { width: 330px; height: 158px; }
+  .legend { font: 600 12.5px/1.5 'Segoe UI', sans-serif; }
+  .legend i { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+  .legend .bloc { font: 700 13px/1.2 Bahnschrift, sans-serif; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute); margin-top: 5px; }
+  .map { width: 268px; height: 368px; }
+
+  /* Three main stories, each with its own drawn panel */
+  .mains { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-bottom: 3px solid var(--ink); height: 292px; }
+  .main { padding: 12px 18px 10px; border-right: 1px solid var(--line); }
+  .main:first-child { padding-left: 30px; }
+  .main:last-child { border-right: 0; padding-right: 30px; }
+  .main svg { display: block; width: 100%; height: 78px; margin: 8px 0 7px; }
+  .main h2 { font: 700 21px/1.05 Bahnschrift, sans-serif; font-stretch: condensed; margin-bottom: 5px; }
+  .main p { font: 500 13px/1.3 'Segoe UI', sans-serif; margin-bottom: 5px; }
+
+  /* Briefs */
+  .briefs { display: grid; grid-template-columns: repeat(4, 1fr); height: 190px; }
+  .brief { padding: 11px 14px 8px; border-right: 1px solid var(--line); display: flex; flex-direction: column; }
+  .brief:first-child { padding-left: 30px; }
+  .brief:last-child { border-right: 0; padding-right: 30px; }
+  .brief .ico { display: flex; align-items: center; gap: 8px; }
+  .brief svg { width: 34px; height: 34px; flex: none; }
+  .brief h3 { font: 700 16.5px/1.06 Bahnschrift, sans-serif; font-stretch: condensed; margin: 7px 0 4px; }
+  .brief p { font: 500 12.3px/1.28 'Segoe UI', sans-serif; margin-bottom: 4px; flex: 1; }
+
+  .foot { position: absolute; left: 0; right: 0; bottom: 0; height: 40px; background: var(--night); color: #dfe6ec;
+    display: flex; align-items: center; justify-content: space-between; padding: 0 30px; font: 600 12.5px/1 'Segoe UI', sans-serif; }
+  .foot b { color: #7fd3e0; }
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div>
+    <div class="day">FRIDAY · THE WORLD'S NEWS OF</div>
+    <div class="date">27 NOVEMBER 2026</div>
+  </div>
+  <div class="name"><b>The Day in Full</b><small>Eight stories · five continents<br>the outlet that reported each is named under it</small></div>
+</header>
+
+<section class="lead">
+  <div>
+    <span class="tag" style="background:var(--pacific)">New Zealand · Final election count</span>
+    <h1>Hung parliament in New Zealand: Luxon's coalition ends one seat short</h1>
+    <p class="dek">The official count, released Friday with some 485,000 special votes, ties the National–ACT–NZ First government 65–65 with the opposition in a 130-seat house. The 7-seat Opportunity Party now holds the balance; Luxon says formal talks will begin, and a fresh election is possible.</p>
+    <div class="seats">
+      <svg id="hemi" viewBox="0 0 330 158" role="img" aria-label="Seats: opposition 58, Opportunity 7, coalition 65"></svg>
+      <div class="legend">
+        <div class="bloc">Coalition 65</div>
+        <div><i style="background:#1f5fb4"></i>National 40</div>
+        <div><i style="background:#f1c40f"></i>ACT 13 · <i style="background:#2b2b2b"></i>NZ First 12</div>
+        <div class="bloc">Opposition 65</div>
+        <div><i style="background:#d7261e"></i>Labour 36 · <i style="background:#2e9b4a"></i>Greens 17</div>
+        <div><i style="background:#8e1b45"></i>Te Pāti Māori 5</div>
+        <div><i style="background:#16b6b6"></i><b>Opportunity 7 — kingmaker</b></div>
+      </div>
+    </div>
+    <p class="src">RNZ · ABC News (Australia) · 1News</p>
+  </div>
+
+  <svg class="map" viewBox="0 0 268 386" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Drawn map of New Zealand with seats that changed hands">
+    <rect width="268" height="386" rx="4" fill="#dcebf0"/>
+    <g stroke="#ffffff" stroke-width="0.6" opacity="0.6">
+      <path d="M0 64 H268 M0 128 H268 M0 192 H268 M0 256 H268 M0 320 H268 M67 0 V386 M134 0 V386 M201 0 V386"/>
+    </g>
+    <g transform="translate(18 18)" fill="#f4eedd" stroke="#6d7a63" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M125 13 L130 13 L150 32 L157 46 L165 70 L175 63 L181 80 L188 92 L202 98 L220 87 L230 92 L220 116 L219 126 L201 135 L195 159 L188 169 L172 186 L163 178 L165 169 L170 159 L166 146 L154 138 L144 130 L150 124 L163 102 L163 94 L157 78 L152 61 L145 49 L136 39 L132 30 Z"/>
+      <path d="M129 159 L127 166 L136 178 L148 169 L154 188 L143 205 L125 226 L132 238 L118 241 L99 253 L94 270 L89 289 L73 302 L47 306 L15 291 L21 272 L39 258 L58 241 L94 212 L98 206 L103 189 L114 166 Z"/>
+      <ellipse cx="40" cy="316" rx="9" ry="6"/>
+      <!-- Southern Alps, a few strokes -->
+      <path d="M56 262 L66 252 L76 258 M84 236 L94 226 L102 232 M104 212 L112 202 L118 207" fill="none" stroke="#9aa58f"/>
+      <!-- Mt Ruapehu -->
+      <path d="M176 128 L183 118 L190 128" fill="none" stroke="#9aa58f"/>
+    </g>
+    <g font-family="Bahnschrift, Segoe UI" font-stretch="condensed" stroke="#dcebf0" stroke-width="3" paint-order="stroke" stroke-linejoin="round">
+      <!-- Auckland -->
+      <circle cx="180" cy="90" r="3.5" fill="#111a24"/>
+      <text x="136" y="94" font-size="12" font-weight="600" fill="#111a24">Auckland</text>
+      <!-- Hamilton East: Labour gain -->
+      <circle cx="190" cy="112" r="8" fill="#d7261e" stroke="#fff" stroke-width="2"/>
+      <text x="203" y="116" font-size="11.5" font-weight="700" fill="#d7261e">Hamilton E.</text>
+      <text x="203" y="128" font-size="10.5" font-weight="600" fill="#59636f">Labour +172</text>
+      <!-- Wairarapa: Labour gain by 81 votes -->
+      <circle cx="195" cy="189" r="8" fill="#d7261e" stroke="#fff" stroke-width="2"/>
+      <text x="208" y="186" font-size="11.5" font-weight="700" fill="#d7261e">Wairarapa</text>
+      <text x="208" y="198" font-size="10.5" font-weight="600" fill="#59636f">Labour +81</text>
+      <!-- Wellington Bays: Greens gain -->
+      <circle cx="181" cy="198" r="7" fill="#2e9b4a" stroke="#fff" stroke-width="2"/>
+      <text x="112" y="222" font-size="11.5" font-weight="700" fill="#2e9b4a">Wellington Bays</text>
+      <text x="112" y="234" font-size="10.5" font-weight="600" fill="#59636f">Greens gain</text>
+      <text x="38" y="196" font-size="10" font-weight="700" fill="#5d8c99" letter-spacing="2">TASMAN SEA</text>
+      <text x="196" y="292" font-size="10" font-weight="700" fill="#5d8c99" letter-spacing="2" transform="rotate(-90 196 292)">PACIFIC</text>
+    </g>
+    <g transform="translate(128 298)">
+      <rect width="130" height="78" rx="4" fill="#0d1b2a"/>
+      <text x="10" y="18" font-family="Segoe UI" font-size="10" font-weight="700" fill="#7fd3e0">SPECIAL VOTES</text>
+      <text x="10" y="31" font-family="Segoe UI" font-size="10" font-weight="700" fill="#7fd3e0">MOVED THE SEATS</text>
+      <text x="10" y="50" font-family="Bahnschrift" font-size="13" font-weight="600" fill="#b9c4cf">Election night 67–64</text>
+      <text x="10" y="68" font-family="Bahnschrift" font-size="16" font-weight="700" fill="#fff">Final 65–65</text>
+    </g>
+  </svg>
+</section>
+
+<section class="mains">
+  <article class="main">
+    <span class="tag" style="background:var(--europe)">Ukraine · Russia</span>
+    <svg viewBox="0 0 290 78" aria-hidden="true">
+      <rect width="290" height="78" rx="4" fill="#eef1f8"/>
+      <text x="12" y="30" font-family="Bahnschrift" font-size="28" font-weight="700" fill="#2f4fa8">155</text>
+      <text x="12" y="46" font-family="Segoe UI" font-size="10.5" font-weight="600" fill="#59636f">drones launched</text>
+      <text x="108" y="30" font-family="Bahnschrift" font-size="28" font-weight="700" fill="#1d7a4a">110</text>
+      <text x="108" y="46" font-family="Segoe UI" font-size="10.5" font-weight="600" fill="#59636f">downed or jammed</text>
+      <text x="210" y="30" font-family="Bahnschrift" font-size="28" font-weight="700" fill="#c0392b">27</text>
+      <text x="210" y="46" font-family="Segoe UI" font-size="10.5" font-weight="600" fill="#59636f">sites hit</text>
+      <rect x="12" y="58" width="266" height="9" rx="4.5" fill="#c0392b"/>
+      <rect x="12" y="58" width="189" height="9" rx="4.5" fill="#1d7a4a"/>
+    </svg>
+    <h2>Russia sends 155 drones at Ukraine overnight</h2>
+    <p>Ukraine's air force says 110 were stopped; Zelensky warns a bigger strike is coming. In Russia, blasts hit a plant and power station in Tula region after Ukrainian drones.</p>
+    <p class="src">Interfax-Ukraine · UNN · Kyiv Independent</p>
+  </article>
+
+  <article class="main">
+    <span class="tag" style="background:var(--asia)">China · Markets</span>
+    <svg viewBox="0 0 290 78" aria-hidden="true">
+      <rect width="290" height="78" rx="4" fill="#fbeeec"/>
+      <path d="M12 64 H278" stroke="#d9c3bf"/>
+      <g stroke-width="1.5">
+        <line x1="24" y1="30" x2="24" y2="52" stroke="#1d7a4a"/><rect x="19" y="34" width="10" height="14" fill="#1d7a4a"/>
+        <line x1="44" y1="36" x2="44" y2="58" stroke="#1d7a4a"/><rect x="39" y="40" width="10" height="13" fill="#1d7a4a"/>
+        <line x1="64" y1="42" x2="64" y2="62" stroke="#1d7a4a"/><rect x="59" y="46" width="10" height="12" fill="#1d7a4a"/>
+        <line x1="84" y1="44" x2="84" y2="63" stroke="#1d7a4a"/><rect x="79" y="49" width="10" height="11" fill="#1d7a4a"/>
+        <line x1="104" y1="30" x2="104" y2="56" stroke="#c0392b"/><rect x="99" y="34" width="10" height="20" fill="#c0392b"/>
+        <line x1="124" y1="16" x2="124" y2="40" stroke="#c0392b"/><rect x="119" y="19" width="10" height="17" fill="#c0392b"/>
+      </g>
+      <text x="146" y="30" font-family="Bahnschrift" font-size="15" font-weight="700" fill="#c0392b">Shares jump</text>
+      <text x="146" y="47" font-family="Segoe UI" font-size="10.5" font-weight="600" fill="#59636f">after the cabinet pledge;</text>
+      <text x="146" y="60" font-family="Segoe UI" font-size="10.5" font-weight="600" fill="#59636f">red = up in China</text>
+    </svg>
+    <h2>China's cabinet pledges new support for stocks</h2>
+    <p>Premier Li Qiang's State Council promises new policies and a bigger stabilising role for state fund Central Huijin after shares slid; Hong Kong and mainland markets rally.</p>
+    <p class="src">Xinhua · Reuters · Longbridge</p>
+  </article>
+
+  <article class="main">
+    <span class="tag" style="background:var(--americas)">Brazil · Economy</span>
+    <svg viewBox="0 0 290 78" aria-hidden="true">
+      <rect width="290" height="78" rx="4" fill="#fbf2e2"/>
+      <g transform="translate(16 12)">
+        <rect width="84" height="54" rx="4" fill="#1d7a4a"/>
+        <path d="M42 6 L78 27 L42 48 L6 27 Z" fill="#f1c40f"/>
+        <circle cx="42" cy="27" r="13" fill="#2f4fa8"/>
+        <path d="M30 25 Q42 20 54 27" stroke="#fff" stroke-width="2" fill="none"/>
+      </g>
+      <text x="116" y="30" font-family="Bahnschrift" font-size="15" font-weight="700" fill="#b36b00">Banker to Finance</text>
+      <text x="116" y="47" font-family="Segoe UI" font-size="10.5" font-weight="600" fill="#59636f">Luiz Carlos Trabuco,</text>
+      <text x="116" y="60" font-family="Segoe UI" font-size="10.5" font-weight="600" fill="#59636f">Bradesco chairman, from Jan 2027</text>
+    </svg>
+    <h2>Lula names a private banker finance minister</h2>
+    <p>Brazil's president picks Bradesco chairman Luiz Carlos Trabuco for his new term from January, a choice read as a bid to calm markets; São Paulo stocks surged on the reports.</p>
+    <p class="src">AFP (France 24) · The Rio Times</p>
+  </article>
+</section>
+
+<section class="briefs">
+  <article class="brief">
+    <div class="ico"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="6" fill="#2f4fa8"/><g fill="#f1c40f"><circle cx="17" cy="7" r="2"/><circle cx="24" cy="10" r="2"/><circle cx="27" cy="17" r="2"/><circle cx="24" cy="24" r="2"/><circle cx="17" cy="27" r="2"/><circle cx="10" cy="24" r="2"/><circle cx="7" cy="17" r="2"/><circle cx="10" cy="10" r="2"/></g><path d="M12 12 L22 22 M22 12 L12 22" stroke="#fff" stroke-width="2.5"/></svg><span class="tag" style="background:var(--europe)">EU</span></div>
+    <h3>EU summit ends with no budget deal</h3>
+    <p>Leaders fail to agree the 2028–34 budget or a €45bn Ukraine loan for 2027; both go to December.</p>
+    <p class="src">Euronews · The Copenhagen Post</p>
+  </article>
+  <article class="brief">
+    <div class="ico"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="6" fill="#3d4a5c"/><path d="M9 17 Q9 9 17 9 Q24 9 25 15 Q30 15 30 20 Q30 24 25 24 H10 Q5 24 5 20 Q5 17 9 17 Z" fill="#dfe6ec"/><path d="M15 25 L12 31 H16 L14 34" stroke="#f1c40f" stroke-width="2" fill="none"/></svg><span class="tag" style="background:#3d4a5c">United States</span></div>
+    <h3>Storm cuts power to nearly 1m in US</h3>
+    <p>Thanksgiving gales flood coasts; Macy's 100th parade postponed to Saturday, a first for weather.</p>
+    <p class="src">AP · France 24 · CBS News</p>
+  </article>
+  <article class="brief">
+    <div class="ico"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="6" fill="#1d7a4a"/><path d="M8 11 H11 L14 23 H25 L27 14 H12" stroke="#fff" stroke-width="2.2" fill="none" stroke-linejoin="round"/><circle cx="15" cy="27" r="2" fill="#fff"/><circle cx="24" cy="27" r="2" fill="#fff"/></svg><span class="tag" style="background:var(--money)">Retail</span></div>
+    <h3>Black Friday: $12.9bn online forecast</h3>
+    <p>Adobe expects US online sales up 9.2% on the year as the shopping weekend begins.</p>
+    <p class="src">Adobe · Digital Commerce 360</p>
+  </article>
+  <article class="brief">
+    <div class="ico"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="6" fill="#c0392b"/><path d="M7 26 V14 L17 8 L27 14 V26 Z" fill="#fff"/><rect x="14" y="18" width="6" height="8" fill="#c0392b"/><path d="M5 30 H29" stroke="#fff" stroke-width="2"/></svg><span class="tag" style="background:var(--asia)">South Korea</span></div>
+    <h3>School support staff strike</h3>
+    <p>Non-regular school workers walk out nationwide; some schools serve bread and milk for lunch.</p>
+    <p class="src">SBS <span class="one">◆ single source</span></p>
+  </article>
+</section>
+
+<footer class="foot">
+  <span><b>The Day in Full</b> · events and first reports of Friday 27 November 2026</span>
+  <span>◆ marks a story only one outlet carried</span>
+</footer>
+
+<script>
+  // Parliament seat chart: 130 seats in a half circle, filled left to right by bloc.
+  const parties = [['#2e9b4a', 17], ['#d7261e', 36], ['#8e1b45', 5], ['#16b6b6', 7], ['#2b2b2b', 12], ['#f1c40f', 13], ['#1f5fb4', 40]];
+  const svg = document.getElementById('hemi');
+  const NS = 'http://www.w3.org/2000/svg';
+  const rows = 6, r0 = 82, r1 = 150, cx = 165, cy = 151, total = 130;
+  const radii = Array.from({ length: rows }, (_, i) => r0 + (r1 - r0) * i / (rows - 1));
+  const sum = radii.reduce((a, b) => a + b, 0);
+  let counts = radii.map((r) => Math.round(total * r / sum));
+  counts[rows - 1] += total - counts.reduce((a, b) => a + b, 0);
+  const seats = [];
+  radii.forEach((r, i) => {
+    for (let j = 0; j < counts[i]; j++) {
+      const a = Math.PI - Math.PI * j / (counts[i] - 1);
+      seats.push({ a, x: cx + r * Math.cos(a), y: cy - r * Math.sin(a) });
+    }
+  });
+  seats.sort((p, q) => q.a - p.a);
+  let k = 0;
+  for (const [colour, n] of parties) {
+    for (let j = 0; j < n; j++, k++) {
+      const c = document.createElementNS(NS, 'circle');
+      c.setAttribute('cx', seats[k].x.toFixed(2)); c.setAttribute('cy', seats[k].y.toFixed(2));
+      c.setAttribute('r', '5.2'); c.setAttribute('fill', colour);
+      svg.appendChild(c);
+    }
+  }
+  const label = (x, y, text, size, colour, weight) => {
+    const t = document.createElementNS(NS, 'text');
+    Object.entries({ x, y, 'text-anchor': 'middle', 'font-family': 'Bahnschrift, Segoe UI', 'font-size': size, 'font-weight': weight, fill: colour })
+      .forEach(([key, v]) => t.setAttribute(key, v));
+    t.textContent = text; svg.appendChild(t);
+  };
+  label(165, 128, '65–65', 26, '#111a24', 700);
+  label(165, 146, '66 to govern', 11, '#59636f', 600);
+</script>
+</body>
+</html>
